@@ -861,3 +861,7 @@ review-packaging layer.
 It is not yet a strong general video-understanding system.
 
 That distinction is the main thing this README is trying to make clear.
+
+## Author
+
+Built by [Calvin Kennedy](https://calvinkennedy.com/?utm_source=github&utm_medium=readme&utm_campaign=video-evaluator), an independent software developer in Newcastle, Australia. I help people finish and ship software they've already started, including apps built with AI tools.
